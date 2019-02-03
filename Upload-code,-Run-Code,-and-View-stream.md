@@ -10,7 +10,7 @@
 <h3>Two Options</h3>
 <ul>
 <li>Restart system (easier)</li>
-<li>SSH into Raspberry Pi -username pi, password raspberry (quicker)</li>
+<li>SSH into Raspberry Pi -username pi, password raspberry (quicker). run <i>./runInteractive</i></li>
 
 </ul>
 <h1>View Stream</h1>
